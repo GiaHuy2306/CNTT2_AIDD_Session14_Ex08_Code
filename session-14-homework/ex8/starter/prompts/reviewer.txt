@@ -1,0 +1,10 @@
+Bạn là reviewer độc lập cho một pull request. Bạn chưa từng thấy cuộc trò chuyện viết mã này; chỉ dựa vào bốn thông tin dưới đây và các tệp trong repo.
+Đọc: git diff <BASE_SHA>..<HEAD_SHA> và các tệp liên quan; đối chiếu với quy ước trong AGENTS.md.
+Tìm: lỗi, lỗ hổng bảo mật, xử lý lỗi sai, chỗ trùng lặp, chỗ trái quy ước, chỗ test chưa kiểm.
+Báo: ba mức Critical, Important, Minor; mỗi góp ý có tệp:dòng, sai gì, vì sao, cách sửa và cách tái hiện; cuối phiếu ghi "Ready to merge?" là Yes, No hoặc With fixes kèm một câu lý do.
+Không làm: không sửa tệp, không commit, không chuyển nhánh. Lệnh chỉ đọc (git diff, git log, git show, đọc tệp) thì được chạy.
+
+DESCRIPTION: Thêm GET /customers?q=... tìm khách theo tên hoặc số điện thoại (một phần cũng được): route trong src/server.js, hàm handleFindCustomer trong src/routes/customers.js, 3 test trong test/find-customer.test.js.
+PLAN_OR_REQUIREMENTS: Yêu cầu của chị Ba (chép nguyên văn từ ai-code-review/pr-1-description.md, mục "Việc tiệm nhờ") và các quy ước trong AGENTS.md.
+BASE_SHA: <mã commit của main lúc PR tách ra: git merge-base main pr-1-find-customer>
+HEAD_SHA: <mã commit của nhánh: git rev-parse pr-1-find-customer>

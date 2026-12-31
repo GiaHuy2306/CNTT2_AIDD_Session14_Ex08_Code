@@ -1,0 +1,8 @@
+Tin nhắn của chị Ba (chủ tiệm giặt ủi), sáng thứ Hai 21/12/2026, Bình chuyển cho nhóm:
+
+"Chị xem báo cáo doanh thu từ 14/12 đến 15/12 trên máy quầy, ra 156.000đ. Sổ tay chị ghi 382.000đ.
+Hôm 15/12 có hai đơn trả buổi tối (chị Lan 19:10, anh Tâm 20:30), báo cáo không có hai đơn này.
+Anh thợ máy tính hôm trước nói chắc do giờ quốc tế, đơn buổi tối bị tính sang ngày hôm sau. Các em xem giúp chị."
+
+Lệnh tương đương chị Ba bấm trên máy quầy (dữ liệu mẫu của repo giống sổ của tiệm):
+  node scripts/try-api.js GET "/reports/revenue?from=2026-12-14&to=2026-12-15"
